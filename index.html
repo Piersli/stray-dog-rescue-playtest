@@ -3,11 +3,39 @@ const WEB_AUDIO_FILES={"bark":"data:audio/wav;base64,UklGRqwVAABXQVZFZm10IBAAAAA
 const WEB_AGE_BADGE="data:image/png;base64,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H3/sjhQARowYwTnnnENVVRUFBQUkk8ksHyAajbqN73SQw9KCbdZ8Pp87iiktLeWWW26hpqYGTdMIhULEYjHefPNNwuEw48ePZ+rUqbS2tiKlZPTo0TQ3NxMKhbjiiivo6Ojg9ddf54knnmDz5s2sWLGCf/iHf+D73/++S0KOGDGiT7OQybhblsXQoUO57777enInbidk8jnOda/XS3FxMVJK148LhUKu8Odyih2uJxqNunkEAgE8Hk8WN9UzfX5+/jGNYk8aD+SMrBz7nkmaOUPN+vp6fv7zn9PY2Oimk1Ly8ccfu6OUBx98kNWrV7t567rOjTfeyPz589E0jYKCAgoKCnjrrbeoqqrizjvvRNM0HnvsMbZv386UKVM466yz+Od//meampq49dZbueGGG9zOCoVCXH/99ezbt4/JkyezePFiTNPE7/dz9dVXk5+fn1N4nE9HRwfPPvssBw8eJBgMsmXLFpfXcurTs8NydXBRURE/+clPGDlyJOPGjePXv/61a+5zaTClFHv37uW+++6jubmZvLw8/vEf/9EdNfYUOAcej4fx48cfdT86fen8PGE8UElJCV/5yldYtGgRBw8e5Pnnn6elpcW9rpSis7OT5557jt27d2cV1NFIUkref/99PvzwQ3eo6vF4WLhwIfPmzXM5mkOHDvH2228zduxYYrEYAA0NDXR2dpKfn08sFmPTpk3u1MmaNWtYuXKl20GJRIKysjJM0+Spp57i6aefJhqNMn36dL785S8zcuRILMuivr6etrY2duzY4dZl165d3HnnnQBMmjSJmpoa2tvbs9rC8QfB7tBcw/YhQ4a4pqW4uJiLLroIsAWstbWVVCpFYWEhfr/fFb6PPvqIn//854AtGGeffTYLFixw07W3t9PZ2UllZWWW0/xZTfweVx6ovLycW265BYDVq1ezevVqWlpasgrvNKxpmgSDQS6//HJGjBiBrutZVHwqleK1115j/fr17tuUOaXg3GtZFlJKDh06RGdnJ7quM2HChCwVrJRi48aNLF++nHg83qtuzhsrhGDFihWEw2Fuv/12urq6uO+++3jjjTdoaGhw/RPHvyotLWXixIlcc801JJNJV7gNw2DPnj089thjtLa2MnfuXC655JJePlIgEKC8vNytmyNkbW1t/Pu//zvbtm1j5MiRnHvuuVx44YXk5eX10oyO+YtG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";
 "use strict";
 const REWARD_CONFIG = {"mode":"free_launch","units":{}};
-const BUILD_ID = "M18-3fd617067538";
+const BUILD_ID = "M21-ad31ebf3f64f";
 class AppError extends Error {
     constructor(message) { super(message); this.name = 'AppError'; }
 }
 const HOME_VIDEO_CLIPS = ['rainyNight', 'sunnyWindow', 'ginkgoYard', 'porchWelcome', 'hearthSweet'];
+const CARE_GUIDES = ['greet-dog', 'greet', 'wet', 'scrub', 'lather', 'rinse', 'dry', 'reveal', 'comb', 'accessory', 'styling-done', 'camera-shutter', 'camera-next', 'billing', 'receipt'];
+const FIRST_GUIDE_MS = 1350, IDLE_GUIDE_MS = 4200, SHOP_GUIDE_MS = 5500;
+class StepGuides {
+    constructor(ledger, save) {
+        this.ledger = ledger;
+        this.save = save;
+        this.step = '';
+        this.dueAt = Infinity;
+    }
+    getGuideAge(step, now) {
+        if (step !== this.step) {
+            this.step = step;
+            const delay = !step ? Infinity : step === 'shop' ? SHOP_GUIDE_MS : this.ledger.seenGuides.includes(step) ? IDLE_GUIDE_MS : FIRST_GUIDE_MS;
+            this.dueAt = now + delay;
+        }
+        return now - this.dueAt;
+    }
+    resetIdleTime(now) {
+        if (this.step)
+            this.dueAt = now + (this.step === 'shop' ? SHOP_GUIDE_MS : IDLE_GUIDE_MS);
+    }
+    completeGuide(step) {
+        if (this.ledger.seenGuides.includes(step))
+            return;
+        this.ledger.seenGuides.push(step);
+        this.save();
+    }
+}
 function ledgerTier(value, fallback) {
     return value === 1 || value === 2 || value === 3 ? value : fallback;
 }
@@ -83,6 +111,7 @@ function createMiniLedger(raw) {
         && new Set(selection).size === selection.length && selection.every(id => typeof id === 'string' && ids.has(id)) ? selection : undefined;
     return {
         homeGuide: saved.homeGuide === 'pending' || saved.homeGuide === 'done' ? saved.homeGuide : undefined,
+        seenGuides: CARE_GUIDES.filter(key => Array.isArray(saved.seenGuides) && saved.seenGuides.includes(key)),
         wallet: Number.isSafeInteger(saved.wallet) && saved.wallet >= 0 ? saved.wallet : 60,
         isMuted: saved.isMuted === true,
         completed: ['mix', 'husky', 'curly'].filter(kind => Array.isArray(saved.completed) && saved.completed.includes(kind)),
@@ -1979,6 +2008,7 @@ class GoldenBath {
         return { x: PAW_ANCHOR.x + (x - PAW_ANCHOR.x) / build.width, y: PAW_ANCHOR.y + (y - PAW_ANCHOR.y) / build.height };
     }
     get grassBurrs() { return this.burrs; }
+    get activeBurrGrip() { var _a; return ((_a = this.burrGrip) === null || _a === void 0 ? void 0 : _a.burr.isPicked) ? null : this.burrGrip; }
     get mudClumps() { return this.clumps; }
     get harborCare() { return this.harborCareAmount; }
     get needsGreeting() { return this.isWaitingForCat; }
@@ -2750,37 +2780,6 @@ class GoldenBath {
                         drawHarborKelp(c, x, burr.y, pull * .025);
                     else
                         this.drawGrassBurr(c, x, burr.y, burr.side * .38);
-                    if (!grip)
-                        continue;
-                    c.save();
-                    c.translate(x, burr.y);
-                    c.lineWidth = 3;
-                    c.lineCap = 'round';
-                    c.beginPath();
-                    c.arc(0, 0, 21, 0, Math.PI * 2);
-                    c.strokeStyle = '#705d43';
-                    c.stroke();
-                    const elapsed = Math.min(1, (now - grip.startedAt) / BURR_HOLD_MS);
-                    c.beginPath();
-                    c.arc(0, 0, 21, -Math.PI / 2, Math.PI * (2 * elapsed - .5));
-                    c.strokeStyle = '#ffdf78';
-                    c.stroke();
-                    if (grip.isReady) {
-                        c.scale(burr.side, 1);
-                        c.strokeStyle = '#594c35';
-                        c.lineWidth = 5;
-                        c.beginPath();
-                        c.moveTo(27, 0);
-                        c.lineTo(43, 0);
-                        c.moveTo(37, -6);
-                        c.lineTo(43, 0);
-                        c.lineTo(37, 6);
-                        c.stroke();
-                        c.strokeStyle = '#ffe292';
-                        c.lineWidth = 2.5;
-                        c.stroke();
-                    }
-                    c.restore();
                 }
             }
         }
@@ -4557,8 +4556,12 @@ function createPlatform() {
                         return;
                     canvas.setPointerCapture(event.pointerId);
                 }
-                else if (!canvas.hasPointerCapture(event.pointerId))
+                else if (!canvas.hasPointerCapture(event.pointerId)) {
+                    if (phase === 'move')
+                        for (const fn of touchListeners)
+                            fn('hover', event.pointerId, event.clientX, event.clientY);
                     return;
+                }
                 event.preventDefault();
                 for (const fn of touchListeners)
                     fn(phase, event.pointerId, event.clientX, event.clientY);
@@ -4765,6 +4768,8 @@ class BathScene {
         this.lastSoundAt = -Infinity;
         this.soundIndex = 0;
         this.frameTime = 0;
+        this.missedAt = 0;
+        this.missedBurr = null;
         this.engine = new GoldenBath(canvas, (phase, progress, hint) => {
             if (!this.isRunning)
                 return;
@@ -4780,6 +4785,11 @@ class BathScene {
     get foundClues() { return this.engine.foundClues; }
     get stage() { return this.phase; }
     get progress() { return this.percent; }
+    get guideStep() {
+        if (this.percent === 100 || this.phase === 'rest')
+            return '';
+        return this.engine.needsGreeting ? (this.pet.kind === 'cat' ? 'greet' : 'greet-dog') : this.phase;
+    }
     start() {
         var _a;
         currentCoat = this.pet.coat;
@@ -4789,6 +4799,7 @@ class BathScene {
         this.percent = 0;
         this.isRunning = false;
         this.isPreview = false;
+        this.missedBurr = null;
         this.stroke = null;
         this.lastSoundAt = -Infinity;
         this.soundIndex = 0;
@@ -4889,6 +4900,50 @@ class BathScene {
     projectPoint(x480, y350, boxX, boxY, boxW, boxH) {
         return { x: boxX + (x480 - CLOSEUP_VIEW.x) * boxW / CLOSEUP_VIEW.w, y: boxY + (y350 - CLOSEUP_VIEW.y) * boxH / CLOSEUP_VIEW.h };
     }
+    getBurrCue(now, idleAge) {
+        var _a;
+        if (this.phase !== 'scrub')
+            return null;
+        const grip = this.engine.activeBurrGrip;
+        if (grip)
+            return { burr: grip.burr, mode: grip.isReady ? 'ready' : 'hold', age: now - grip.startedAt };
+        const burr = (_a = this.missedBurr) !== null && _a !== void 0 ? _a : this.engine.grassBurrs.find(b => !b.isPicked);
+        if (!burr)
+            return null;
+        if (this.missedBurr && now - this.missedAt < 240)
+            return { burr, age: now - this.missedAt, mode: 'retry' };
+        return { burr, age: idleAge, mode: idleAge < 0 ? 'waiting' : 'demo' };
+    }
+    updateBurrGuide(grip, action, x, y) {
+        var _a;
+        const burrs = this.engine.grassBurrs;
+        if (!burrs.length)
+            return;
+        if (this.engine.activeBurrGrip) {
+            this.missedBurr = null;
+            return;
+        }
+        if (action === 'down' || (grip === null || grip === void 0 ? void 0 : grip.burr.isPicked))
+            this.missedBurr = null;
+        if (this.missedBurr)
+            return;
+        if (grip && !grip.burr.isPicked)
+            this.missedBurr = grip.burr;
+        else if (action === 'move' && this.stroke) {
+            const from = this.stroke, dx = x - from.x, dy = y - from.y, lengthSq = dx * dx + dy * dy;
+            const build = BATH_BUILD[this.pet.kind];
+            this.missedBurr = (_a = burrs.find(b => {
+                if (b.isPicked || !lengthSq)
+                    return false;
+                const bx = PAW_ANCHOR.x + (b.x - PAW_ANCHOR.x) * build.width - from.x;
+                const by = PAW_ANCHOR.y + (b.y - PAW_ANCHOR.y) * build.height - from.y;
+                const t = Math.max(0, Math.min(1, (bx * dx + by * dy) / lengthSq));
+                return Math.hypot(bx - t * dx, by - t * dy) < 12;
+            })) !== null && _a !== void 0 ? _a : null;
+        }
+        if (this.missedBurr)
+            this.missedAt = artNow();
+    }
     pointer(action, x, y, id = 1) {
         var _a, _b;
         if (!this.isRunning)
@@ -4902,8 +4957,11 @@ class BathScene {
         else if (!previous || previous.id !== id)
             return;
         const isSurface = this.phase === 'wet' || this.phase === 'lather';
+        const grip = this.engine.activeBurrGrip;
         if (action === 'up' || action === 'cancel') {
             this.engine.endStroke(x, y, id, action === 'up');
+            if (this.phase === 'scrub')
+                this.updateBurrGuide(grip, action, x, y);
             this.stroke = null;
             return;
         }
@@ -4918,6 +4976,8 @@ class BathScene {
                 this.engine.beginStroke(x, y, id);
             else
                 this.engine.moveStroke(x, y, id);
+            if (this.phase === 'scrub')
+                this.updateBurrGuide(grip, action, x, y);
         }
         else if (this.percent < 100) {
             const dx = x - ((_a = previous === null || previous === void 0 ? void 0 : previous.x) !== null && _a !== void 0 ? _a : x), dy = y - ((_b = previous === null || previous === void 0 ? void 0 : previous.y) !== null && _b !== void 0 ? _b : y);
@@ -5189,6 +5249,8 @@ class CanvasUI {
         this.capsuleLeft = 296;
         this.capsuleMidY = -20;
         this.regions = [];
+        this.heroAction = '';
+        this.hasModal = false;
         this.pages = new Map();
         this.previousTick = 0;
         this.walletIconX = 141;
@@ -5232,6 +5294,8 @@ class CanvasUI {
         this.cancelTouch();
     }
     begin(time = this.now()) {
+        this.heroAction = '';
+        this.hasModal = false;
         this.paintTime = time;
         this.paintSequence++;
         this.regions.length = 0;
@@ -5486,6 +5550,72 @@ class CanvasUI {
         paintGuestOval(c, px, py, 3, 3, 0, '#fff4cc');
         c.restore();
     }
+    drawActionGuide(id) {
+        const r = this.regions.slice().reverse().find(area => area.id === id);
+        if (!r)
+            return;
+        const c = this.ctx;
+        c.save();
+        c.beginPath();
+        appendArtRoundRect(c, r.x - 2, r.y - 2, r.w + 4, r.h + 4, 13);
+        c.strokeStyle = '#93612c';
+        c.lineWidth = 5;
+        c.stroke();
+        c.strokeStyle = '#ffe58e';
+        c.lineWidth = 3;
+        c.stroke();
+        c.restore();
+    }
+    drawBurrCue(x, y, { burr, mode, age }) {
+        const c = this.ctx, isStill = this.platform.reducedMotion, isDemo = mode === 'demo' || mode === 'retry';
+        const cycle = isDemo ? (isStill ? 1100 : age % 1950) : age;
+        const holdMs = isDemo ? 650 : BURR_HOLD_MS;
+        const charge = Math.min(1, Math.max(0, cycle / holdMs));
+        const isPull = isDemo ? cycle >= holdMs : mode === 'ready';
+        const hasFlash = !isStill && (mode === 'retry' || (isPull && cycle - holdMs < 140));
+        const radius = 21 - 7 * charge;
+        c.save();
+        c.translate(x, y);
+        c.scale(burr.side, 1);
+        c.lineCap = 'round';
+        c.lineJoin = 'round';
+        c.beginPath();
+        c.arc(0, 0, radius, 0, Math.PI * 2);
+        c.strokeStyle = '#614e37';
+        c.lineWidth = 5;
+        c.stroke();
+        c.strokeStyle = mode === 'retry' ? '#fffbea' : isPull ? '#e9bc58' : '#ffefd0';
+        c.lineWidth = mode === 'retry' ? 4 : 2.8;
+        c.stroke();
+        c.beginPath();
+        c.arc(0, 0, radius, -Math.PI / 2, -Math.PI / 2 + charge * Math.PI * 2);
+        c.strokeStyle = hasFlash ? '#fffef2' : isPull ? '#f5ce66' : '#e8a32f';
+        c.lineWidth = hasFlash ? 5 : 3.2;
+        c.stroke();
+        if (isPull) {
+            c.beginPath();
+            c.moveTo(18, -2.2);
+            c.lineTo(37, -2.2);
+            c.lineTo(37, -7);
+            c.lineTo(46, 0);
+            c.lineTo(37, 7);
+            c.lineTo(37, 2.2);
+            c.lineTo(18, 2.2);
+            c.closePath();
+            c.strokeStyle = '#49634d';
+            c.lineWidth = 3.2;
+            c.stroke();
+            c.fillStyle = hasFlash ? '#fffdec' : '#ffdf83';
+            c.fill();
+        }
+        if (isDemo && !isStill) {
+            const pull = Math.min(1, Math.max(0, (cycle - holdMs - 120) / 650));
+            const lift = Math.max(0, 1 - Math.abs(cycle - 1540) / 120);
+            paintGuestOval(c, 14 + 32 * pull, -7 * lift, 3.5, 3.5, 0, '#66583e');
+            paintGuestOval(c, 14 + 32 * pull, -7 * lift, 2.3, 2.3, 0, '#fffbea');
+        }
+        c.restore();
+    }
     notebookHeader(title, closeId, onClose, back, subtitle) {
         const c = this.ctx, y = this.top;
         c.save();
@@ -5549,6 +5679,8 @@ class CanvasUI {
         const isPressed = enabled && this.isPressed(id);
         const c = this.ctx, r = Math.min(11, h / 2), faceY = y + (isPressed ? 1.5 : 0), faceH = h - 2.5, midY = faceY + faceH / 2;
         const isHero = enabled && style === 'hero', isSubtle = enabled && style === 'subtle';
+        if (isHero)
+            this.heroAction = id;
         c.save();
         if (isSubtle) {
             this.card(x, faceY, w, h - 1, 'rgba(251,243,224,0.82)', '#cbb894', h / 2);
@@ -5692,6 +5824,7 @@ class CanvasUI {
             s.velocity = 0;
     }
     block(contentTop = this.top, panelKey = 'dialog') {
+        this.hasModal = true;
         this.finishPanel();
         this.regions.length = 0;
         this.interactiveScroll = undefined;
@@ -8768,13 +8901,10 @@ class HomeVideoInbox {
     }
 }
 class BathJuiceController {
-    constructor(platform, rewards, notify, _ledger) {
+    constructor(platform, rewards, notify) {
         this.platform = platform;
         this.rewards = rewards;
         this.notify = notify;
-        this.guideStep = '';
-        this.guideStartedAt = 0;
-        this.guideTouchedAt = Infinity;
         this.isHerbalWarm = false;
         this.hasThanked = false;
         this.hasStroked = false;
@@ -8797,7 +8927,6 @@ class BathJuiceController {
     get hasTurbo() { return this.isHerbalWarm; }
     startOrder(bath, profile, timeMs) {
         var _a;
-        this.guideStep = '';
         this.isHerbalWarm = false;
         this.hasThanked = false;
         this.hasStroked = false;
@@ -8819,8 +8948,6 @@ class BathJuiceController {
     }
     onPointer(bath, action, x480, y350, phase, timeMs) {
         var _a;
-        if (action === 'down' || action === 'move')
-            this.guideTouchedAt = Math.min(this.guideTouchedAt, timeMs);
         this.seenPhase = phase;
         const guest = BATH_GUESTS.get(bath);
         if ((action !== 'down' && action !== 'move') || phase === 'rest' || (guest === null || guest === void 0 ? void 0 : guest.care.needsGreeting))
@@ -8840,34 +8967,32 @@ class BathJuiceController {
             this.flecks.push({ x: x480, y: y350 + 2, vx: x480 < 238 ? -12 : 12, vy: 8, born: timeMs, life: 1500, kind: 'run', text: '', mark: y350 });
         }
     }
-    drawFirstGesture(ui, bath, x, y, w, h, time) {
-        var _a, _b;
+    drawBathGesture(ui, bath, x, y, w, h, age, cue) {
         const guest = BATH_GUESTS.get(bath);
-        if (!bath.isFirstCare || !guest || bath.progress === 100 || bath.stage === 'rest')
+        if (!guest || bath.progress === 100 || bath.stage === 'rest')
             return '';
-        const burr = bath.stage === 'scrub' ? guest.care.grassBurrs.find(b => !b.isPicked) : undefined;
-        const step = guest.care.needsGreeting ? 'greet' : burr ? 'seed' + burr.side : bath.stage;
-        if (this.guideStep !== step) {
-            this.guideStep = step;
-            this.guideStartedAt = time;
-            this.guideTouchedAt = Infinity;
+        const build = BATH_BUILD[guest.kind];
+        const isGreeting = guest.care.needsGreeting;
+        if (cue) {
+            if (cue.mode === 'waiting')
+                return '';
+            const { burr } = cue, direction = burr.side === -1 ? '左' : '右';
+            const at = bath.projectPoint(PAW_ANCHOR.x + (burr.x - PAW_ANCHOR.x) * build.width, PAW_ANCHOR.y + (burr.y - PAW_ANCHOR.y) * build.height, x, y, w, h);
+            ui.drawBurrCue(at.x, at.y, cue);
+            return cue.mode === 'ready' ? '圈合上了，保持按住，往' + direction + '拉！' :
+                cue.mode === 'hold' ? '按住别动，等金圈合拢。' : '按住圈里的地方，等圈合拢，再往' + direction + '拉。';
         }
-        const age = time - this.guideStartedAt - 2200;
-        const opacity = Math.min(1, age / 250, 1 - (time - this.guideTouchedAt) / 180);
-        if (opacity <= 0)
+        if (age <= 0)
             return '';
-        const build = BATH_BUILD[guest.kind], greet = step === 'greet';
-        const px = (_a = burr === null || burr === void 0 ? void 0 : burr.x) !== null && _a !== void 0 ? _a : (greet ? 206 : 222), py = (_b = burr === null || burr === void 0 ? void 0 : burr.y) !== null && _b !== void 0 ? _b : (greet ? 153 : 191);
+        const px = isGreeting ? 206 : 222, py = isGreeting ? 153 : 191;
         const at = bath.projectPoint(PAW_ANCHOR.x + (px - PAW_ANCHOR.x) * build.width, PAW_ANCHOR.y + (py - PAW_ANCHOR.y) * build.height, x, y, w, h);
-        const dx = greet ? 0 : burr ? burr.side * 27 : 30, dy = greet || burr ? 0 : 22;
+        const dx = isGreeting ? 0 : 30, dy = isGreeting ? 0 : 22;
         ui.ctx.save();
-        ui.ctx.globalAlpha = opacity;
+        ui.ctx.globalAlpha = Math.min(1, age / 180);
         ui.drawGesture(at.x, at.y, dx * w / CLOSEUP_VIEW.w, dy * h / CLOSEUP_VIEW.h, age);
         ui.ctx.restore();
-        if (greet)
+        if (isGreeting)
             return '轻点它身边，让它先闻闻你的手。';
-        if (burr)
-            return '按住金色草籽，等圈圈合上，再朝外轻轻拉。';
         return { wet: '沿着耳尖、背脊和尾巴，慢慢淋湿毛发。', scrub: '来回轻刷，遇到硬泥块就换个方向刷。', lather: '顺着毛发来回揉，把香波搓成小泡泡。', rinse: '沿着泡泡移动花洒，把头、身和尾巴冲净。', dry: '顺着湿毛移动暖风，把它吹得蓬松一点。' }[bath.stage];
     }
     onProgress(phase, progress, _profile, timeMs) {
@@ -8886,18 +9011,21 @@ class BathJuiceController {
         const k = (this.shakeUntil - timeMs) / 340;
         return { dx: Math.sin(timeMs * .055) * 1.4 * k, dy: Math.cos(timeMs * .07) * 1.4 * k };
     }
-    renderTopMeter(ui, y, profile, timeMs) {
+    renderTopMeter(ui, y, profile, timeMs, cue, completedSteps) {
         const c = ui.ctx;
         ui.card(12, y, 366, 36, '#fffaf0', profile.borderColor, 12);
         drawRarityBadge(ui, profile.tier, 18, y + 9, true);
         c.fillStyle = '#be806f';
         heart(c, 75, y + 20, 9);
-        ui.text(this.mood(timeMs), 86, y + 11, 13, '#5c4a38');
+        const hint = (cue === null || cue === void 0 ? void 0 : cue.mode) === 'ready' ? (cue.burr.side === -1 ? '往左拉！' : '往右拉！') :
+            (cue === null || cue === void 0 ? void 0 : cue.mode) === 'hold' ? '按住…等圈合上' : (cue === null || cue === void 0 ? void 0 : cue.mode) === 'retry' ? '再试一次，等圈合拢再拉' : this.mood(timeMs);
+        ui.text(hint, 86, y + 11, 13, '#5c4a38');
         const step = this.seenPhase === 'rest' ? 5 : SPA_STEPS.indexOf(this.seenPhase);
         for (let i = 0; i < 5; i++) {
             const cx = 308 + i * 13;
-            paintGuestOval(c, cx, y + 18, 4.4, 4.4, 0, i < step ? '#72907a' : i === step ? '#b56e50' : '#e5d7bc');
-            if (i === step)
+            const isCurrent = i === step && i >= completedSteps;
+            paintGuestOval(c, cx, y + 18, 4.4, 4.4, 0, i < completedSteps ? '#72907a' : isCurrent ? '#b56e50' : '#e5d7bc');
+            if (isCurrent)
                 paintGuestOval(c, cx, y + 18, 1.7, 1.7, 0, '#fff5df');
         }
     }
@@ -9166,7 +9294,7 @@ class BathJuiceController {
             if (this.react === 'hum')
                 return '下巴被顺着摸过，轻轻哼了一声';
             if (this.react === 'pluck')
-                return '草籽弹进瓷盘，它松了口气';
+                return '摘下来了，它松了口气';
         }
         if (this.seenPhase === 'wet')
             return '温水淋过背脊，紧绷的耳朵放松了';
@@ -9766,6 +9894,7 @@ function drawCoatImprint(ui, pet, x, y, w) {
 }
 const CARE_INK = '#294c40', CARE_SAGE = '#526b59', CARE_CLAY = '#965d47', CARE_PAPER = '#fffaed';
 const CARE_TOOLS = ['comb', 'bow', 'flower', 'scarf', 'sailor', 'bell'];
+const GUIDE_BUTTONS = { reveal: 'to-styling', 'styling-done': 'style-done', 'camera-shutter': 'shutter', 'camera-next': 'use-photo', billing: 'pay', receipt: 'next' };
 const CARE_TOOL_NAMES = { comb: '木梳', ...ACCESSORY_NAMES };
 function splitNookSettlement(total) {
     const subsidy = Math.max(40, Math.round(total * .42));
@@ -9906,6 +10035,7 @@ class AftercareSession {
         this.hasLuckyBell = false;
         this.previousWallet = 0;
         this.now = 0;
+        this.guideAge = -1;
         this.portrait = host.platform.getSharedCanvas('dossier-portrait', 480, 350);
         drawPet(this.portrait.getContext('2d'), pet, NATURAL_LOOK, 0);
         this.crops = getFeatureCrops(pet, foundClues);
@@ -9941,6 +10071,23 @@ class AftercareSession {
     }
     render(ui, time) {
         this.now = time;
+        const { guides } = this.host;
+        let step;
+        if (this.offer || this.isComparing || this.isFiling)
+            step = '';
+        else if (this.stage === 'styling') {
+            if (this.tool === 'comb' && (!this.look.chest || !this.look.tail))
+                step = 'comb';
+            else if (this.look.accessory === 'none' || (this.tool !== 'comb' && this.tool !== this.look.accessory))
+                step = 'accessory';
+            else
+                step = 'styling-done';
+        }
+        else if (this.stage === 'camera')
+            step = this.isReviewing ? 'camera-next' : 'camera-shutter';
+        else
+            step = this.isPaid ? 'receipt' : this.stage;
+        this.guideAge = guides.getGuideAge(step, time);
         const enteredBilling = this.stage === 'billing' && this.seenStage !== 'billing';
         if (this.seenStage === undefined || enteredBilling)
             ui.resetScroll('order-preview');
@@ -9956,7 +10103,7 @@ class AftercareSession {
             this.drawCamera(ui);
         else if (this.isPaid) {
             ui.scroll('receipt', () => this.drawBilling(ui), ui.top, ui.bottom - 60);
-            ui.button('next', '回店里看看它 →', 22, ui.bottom - 49, 346, 45, this.host.home, 'primary');
+            ui.button('next', '回店里看看它 →', 22, ui.bottom - 49, 346, 45, () => { guides.completeGuide('receipt'); this.host.home(); }, 'primary');
         }
         else {
             ui.scroll('order-preview', () => this.drawBilling(ui), ui.top, ui.bottom - 108);
@@ -9964,6 +10111,11 @@ class AftercareSession {
             ui.button('edit-look', '回打扮台', 22, b - 99, 166, 39, () => { this.stage = 'styling'; }, 'light', !this.isFiling);
             ui.button('edit-photo', '重拍或换一张', 198, b - 99, 170, 39, () => { this.stage = 'camera'; this.startViewfinder(); }, 'light', !this.isFiling);
             ui.button('pay', this.isFiling ? '正在收好照片…' : '抱进店内暖窝 · 先领津贴 ¥' + splitNookSettlement(total).subsidy, 22, b - 49, 346, 45, () => { void this.settleOrder(total); }, 'primary', !this.isFiling);
+        }
+        if (step && this.guideAge >= 0) {
+            const action = step === 'accessory' && this.tool === 'comb' ? 'style-bow' : GUIDE_BUTTONS[step];
+            if (action)
+                ui.drawActionGuide(action);
         }
     }
     drawHeading(ui, eyebrow, title) {
@@ -10075,7 +10227,7 @@ class AftercareSession {
         if (!visible.length)
             ui.wrap(p.features.join(' · '), 24, cropY + 36, 340, 15, 21, CARE_SAGE);
         ui.wrap(p.copy, 24, cropY + 132, 344, 16, 24, CARE_INK);
-        ui.button('to-styling', '替' + p.name + '梳妆打扮 →', 22, b - 49, 346, 45, () => { this.stage = 'styling'; }, 'primary');
+        ui.button('to-styling', '替' + p.name + '梳妆打扮 →', 22, b - 49, 346, 45, () => { this.host.guides.completeGuide('reveal'); this.stage = 'styling'; }, 'primary');
     }
     accessoryTarget() {
         const individual = this.pet.individual, isSlender = (individual === null || individual === void 0 ? void 0 : individual.build) === 0, kind = this.pet.kind;
@@ -10097,6 +10249,7 @@ class AftercareSession {
             return;
         }
         this.look = { ...this.look, accessory: this.tool };
+        this.host.guides.completeGuide('accessory');
         this.styleHint = ACCESSORY_NAMES[this.tool] + '戴好了。';
         this.host.platform.audio.play('pluck');
     }
@@ -10126,6 +10279,7 @@ class AftercareSession {
             if (this.combed[part] >= .35) {
                 this.look = { ...this.look, [part]: true };
                 this.combed[part] = 1;
+                this.host.guides.completeGuide('comb');
                 this.styleHint = part === 'chest' ? '胸前的毛顺顺地垂下来。' : '尾巴尖梳开了，轻轻一摇就能看见。';
                 this.host.platform.audio.play('pluck');
             }
@@ -10175,7 +10329,7 @@ class AftercareSession {
                 drawPet(c, this.pet, { ...look, [part]: true }, time);
                 c.restore();
             }
-            if (this.isFirstCare && this.tool === 'comb' && !this.cursor) {
+            if (this.guideAge >= 0 && this.host.guides.step === 'comb') {
                 if (!look.chest)
                     ui.drawGesture(239, 199, 0, 34, this.now);
                 if (!look.tail)
@@ -10185,15 +10339,14 @@ class AftercareSession {
                 const point = this.accessoryTarget();
                 c.save();
                 c.lineWidth = 2;
-                if (this.isFirstCare)
+                c.setLineDash([4, 4]);
+                c.strokeStyle = '#745b42';
+                c.beginPath();
+                c.ellipse(point.x, point.y, this.tool === 'flower' ? 19 : 29, 17, 0, 0, Math.PI * 2);
+                c.stroke();
+                c.setLineDash([]);
+                if (this.guideAge >= 0)
                     ui.drawGesture(point.x, point.y, 0, 0, this.now);
-                else {
-                    c.setLineDash([4, 4]);
-                    c.strokeStyle = '#745b42';
-                    c.beginPath();
-                    c.ellipse(point.x, point.y, this.tool === 'flower' ? 19 : 29, 17, 0, 0, Math.PI * 2);
-                    c.stroke();
-                }
                 c.restore();
             }
             else if (this.cursor && this.tool === 'comb') {
@@ -10223,7 +10376,8 @@ class AftercareSession {
         ui.hit('style-compare', 22, controls, 144, 31, { down: () => { this.isComparing = true; }, up: () => { this.isComparing = false; }, cancel: () => { this.isComparing = false; } });
         ui.button('style-remove', '取下配饰', 175, controls, 91, 31, () => { this.look = { ...this.look, accessory: 'none' }; this.tool = 'comb'; this.styleHint = '配饰收好了。'; }, 'light', this.look.accessory !== 'none');
         ui.button('style-uncomb', '松开梳毛', 275, controls, 93, 31, () => { this.look = { ...this.look, chest: false, tail: false }; this.combed = { chest: 0, tail: 0 }; this.tool = 'comb'; }, 'light', this.look.chest || this.look.tail);
-        ui.wrap(this.styleHint, 23, controls + 38, 345, 13, 18, CARE_SAGE);
+        const shouldGuideAccessory = this.guideAge >= 0 && this.host.guides.step === 'accessory';
+        ui.wrap(shouldGuideAccessory ? (this.tool === 'comb' ? '选一件配饰，试试这枚蝴蝶结。' : '轻点虚线圈，把配饰戴好。') : this.styleHint, 23, controls + 38, 345, 13, 18, CARE_SAGE);
         ui.card(13, kitY - 7, 364, b - 57 - kitY + 7, '#ead6b6', '#bfa27a', 10);
         CARE_TOOLS.forEach((tool, i) => {
             const tx = 22 + (i % columns) * (isCompact ? 177 : 117), ty = kitY + Math.floor(i / columns) * (tileHeight + 5);
@@ -10249,7 +10403,8 @@ class AftercareSession {
             ui.text(tag, labelX + 3, tagY, 11, CARE_SAGE);
             ui.hit('style-' + tool, tx, ty, tileWidth, tileHeight, {
                 down: () => { if (access === '未解锁')
-                    return; this.tool = tool; this.styleHint = tool === 'comb' ? '沿胸口往下梳，尾巴从根部往尖端梳。' : '把配饰拖到圈里，也可以轻点圈心戴上。'; },
+                    return; if (tool !== this.tool)
+                    this.host.guides.getGuideAge('', this.now); this.tool = tool; this.styleHint = tool === 'comb' ? '沿胸口往下梳，尾巴从根部往尖端梳。' : '把配饰拖到圈里，也可以轻点圈心戴上。'; },
                 move: (px, py) => { if (tool !== 'comb' && access !== '未解锁')
                     this.dragIcon = { x: px, y: py }; },
                 up: (px, py) => {
@@ -10265,6 +10420,7 @@ class AftercareSession {
         if (this.dragIcon)
             drawCareTool(c, this.tool, this.dragIcon.x, this.dragIcon.y - 8, .78);
         ui.button('style-done', this.chosen >= 0 && this.matchesLook(this.shots[this.chosen].look) ? '返回安顿单 →' : '去拍到家照 →', 22, b - 49, 346, 45, () => {
+            this.host.guides.completeGuide('styling-done');
             if (this.shots.some(photo => !this.matchesLook(photo.look))) {
                 this.shots = [];
                 this.chosen = -1;
@@ -10333,6 +10489,7 @@ class AftercareSession {
         if (!this.lastPose || !this.liveFrame)
             return;
         this.hasTakenFirstPhoto = true;
+        this.host.guides.completeGuide('camera-shutter');
         this.shots.push({ pose: { ...this.lastPose }, look: { ...this.look }, backdrop: this.host.ledger.activeBackdrop, time: this.shotTime });
         this.reviewPrint(this.shots.length - 1);
         this.flashAt = this.now;
@@ -10508,6 +10665,7 @@ class AftercareSession {
             this.reviewPrint(this.review);
             this.chosen = this.review;
             this.stage = 'billing';
+            this.host.guides.completeGuide('camera-next');
         }, 'primary', !!selected);
     }
     async saveRetake() {
@@ -10518,6 +10676,7 @@ class AftercareSession {
         this.cameraHint = '';
         try {
             await this.retake.onPhoto(this.displayedFrame, shot.pose.moment, shot.backdrop);
+            this.host.guides.completeGuide('camera-next');
         }
         catch {
             this.cameraHint = '照片没能存好。可再点挂照重试，或返回照片墙。';
@@ -10656,6 +10815,7 @@ class AftercareSession {
             this.isPaid = true;
             this.stampTime = this.now;
             this.host.platform.audio.play('cash');
+            this.host.guides.completeGuide('billing');
         }
         catch {
             this.payError = '照片暂时没能存好。选片已保留，腾出空间后可以再安顿。';
@@ -13221,6 +13381,8 @@ class CornerRescueGame {
     get scene() { var _a, _b; return this.isTitleOpen ? 'title' : (_b = (_a = this.aftercare) === null || _a === void 0 ? void 0 : _a.stage) !== null && _b !== void 0 ? _b : (this.bath ? 'bath' : 'home'); }
     constructor(platform) {
         this.platform = platform;
+        this.guideTimer = 0;
+        this.guideWakeAt = Infinity;
         this.isTitleOpen = true;
         this.homeTab = 'porch';
         this.shopEventTimer = 0;
@@ -13243,6 +13405,7 @@ class CornerRescueGame {
         this.isVisible = true;
         this.frame = 0;
         this.lastPaint = -100;
+        this.bathEffectsUntil = 0;
         this.step = () => {
             this.frame = 0;
             if (!this.isVisible)
@@ -13257,6 +13420,7 @@ class CornerRescueGame {
         this.ageGuide = new AgeGuidance(platform, () => this.requestPaint());
         this.coldOpen = new ColdOpenScene(platform);
         this.ledger = readMiniLedger(platform.storage);
+        this.guides = new StepGuides(this.ledger, () => this.saveLedger());
         this.rewards = new RewardGateway(platform, () => this.now(), message => this.showNotice(message), () => this.render());
         this.album = new MiniPhotoAlbum(platform, () => this.render());
         const host = { platform, ledger: this.ledger, save: () => platform.storage.writeLedger(this.ledger), redraw: () => this.render(),
@@ -13285,7 +13449,7 @@ class CornerRescueGame {
         this.handbook = new PetHandbook(host);
         this.blindBox = new BlindBoxBench(host);
         this.postcardBox = new TravelPostcardBox(host);
-        this.bathJuice = new BathJuiceController(platform, this.rewards, message => this.showNotice(message), this.ledger);
+        this.bathJuice = new BathJuiceController(platform, this.rewards, message => this.showNotice(message));
         platform.audio.setMuted(this.ledger.isMuted);
         configureArtPlatform({ getSharedCanvas: (key, w, h) => platform.getSharedCanvas(key, w, h), now: () => this.now(), isReducedMotion: () => platform.reducedMotion,
             playSound: (name, progress = 0) => platform.audio.play(name === 'bubblePop' ? (progress < .34 ? 'bubbleLow' : progress < .70 ? 'bubbleMid' : 'bubbleHigh') : BATH_SOUNDS[name]) });
@@ -13293,11 +13457,21 @@ class CornerRescueGame {
         this.social.initialize();
         platform.onTouch((phase, id, x, y) => {
             var _a;
-            this.rewards.markTouch();
             if (!this.isVisible)
                 return;
+            const now = this.now(), isGuideVisible = now >= this.guides.dueAt;
+            if (phase === 'hover' || phase === 'start' || phase === 'move')
+                this.guides.resetIdleTime(now);
+            if (phase === 'hover') {
+                if (isGuideVisible)
+                    this.render();
+                else if (this.guideTimer)
+                    this.scheduleGuide(this.guides.dueAt, now);
+                return;
+            }
+            this.rewards.markTouch();
             this.ui.input(phase, id, x, y);
-            if (phase !== 'move' || this.scene === 'home' || ((_a = this.aftercare) === null || _a === void 0 ? void 0 : _a.stage) === 'billing')
+            if (phase !== 'move' || isGuideVisible || this.isTitleOpen || this.scene === 'home' || ((_a = this.aftercare) === null || _a === void 0 ? void 0 : _a.stage) === 'billing')
                 this.render();
         });
         platform.onResize(() => { this.ui.resize(); this.render(); });
@@ -13311,6 +13485,8 @@ class CornerRescueGame {
                 this.ui.cancelTouch();
                 platform.cancelFrame(this.frame);
                 this.frame = 0;
+                this.guides.getGuideAge('', this.elapsed);
+                this.scheduleGuide(Infinity, this.elapsed);
                 this.scheduleShopEvents();
             }
             else {
@@ -13408,6 +13584,10 @@ class CornerRescueGame {
         this.bathCanvas = this.platform.getSharedCanvas('bath-scene', 960, 700);
         const tools = getWorkshopStats(this.ledger);
         this.bath = new BathScene(this.bathCanvas, mail.pet, (phase, progress, hint) => {
+            if (phase !== 'rest' && progress > 0)
+                this.guides.completeGuide(phase);
+            if (phase === 'rest')
+                this.guides.completeGuide('dry');
             this.phase = phase;
             this.progress = progress;
             this.hint = hint;
@@ -13443,7 +13623,7 @@ class CornerRescueGame {
         const allowance = this.orderAllowance();
         let isReturningHome = false;
         return new AftercareSession(pet, {
-            platform: this.platform, ledger: this.ledger, save: () => this.platform.storage.writeLedger(this.ledger),
+            platform: this.platform, ledger: this.ledger, guides: this.guides, save: () => this.platform.storage.writeLedger(this.ledger),
             rewards: this.rewards,
             finish: (image, look, total, moment, backdrop, hasLuckyBell) => this.settleOrder(image, look, total, moment, backdrop, hasLuckyBell),
             renderReceiptNote: (ui, y) => {
@@ -14114,7 +14294,10 @@ class CornerRescueGame {
         const u = this.ui, b = this.bath;
         const profile = (_a = this.activeProfile) !== null && _a !== void 0 ? _a : evaluatePetRarity(this.current.pet);
         const shake = this.bathJuice.getShakeOffset(time);
+        const previousStep = b.guideStep;
         b.tick(time);
+        if ((previousStep === 'greet' || previousStep === 'greet-dog') && previousStep !== b.guideStep)
+            this.guides.completeGuide(previousStep);
         const phase = this.phase, availH = u.bottom - u.top, isRest = phase === 'rest';
         const hasKettle = phase !== 'dry' && !isRest;
         const trayH = isRest ? 58 : 74, trayY = u.bottom - trayH - (isRest ? 57 : 5);
@@ -14125,15 +14308,20 @@ class CornerRescueGame {
         const gap = Math.max(11, (stageRoom - maxH) / 3), y = u.top + 44 + gap;
         const h = Math.min(maxH, stageRoom - 3 * gap), w = h * 324 / 296, x = (390 - w) / 2;
         const noteY = (y + h + 4 + trayY - noteH) / 2;
-        this.bathJuice.renderTopMeter(u, u.top + 2, profile, time);
+        const guideAge = this.guides.getGuideAge(b.guideStep, time), burrCue = b.getBurrCue(time, guideAge);
+        const step = isRest ? SPA_STEPS.length : SPA_STEPS.indexOf(phase);
+        const completedSteps = step + Number(!isRest && this.progress === 100);
+        this.bathJuice.renderTopMeter(u, u.top + 2, profile, time, burrCue, completedSteps);
         u.card(x - 7, y - 7, w + 14, h + 14, '#ebd6b3', '#b99c74', 11);
         u.card(x - 3, y - 3, w + 6, h + 6, '#fffdf3', '#dbccb1', 5);
         b.drawStage(u.ctx, x + shake.dx, y + shake.dy, w, h);
         this.bathJuice.renderStageOverlay(u, b, x + shake.dx, y + shake.dy, w, h, phase, profile, time);
-        const guide = this.bathJuice.drawFirstGesture(u, b, x + shake.dx, y + shake.dy, w, h, time);
+        const guide = this.bathJuice.drawBathGesture(u, b, x + shake.dx, y + shake.dy, w, h, guideAge, burrCue);
         const forward = (type, xx, yy) => {
             const pt = b.mapStagePoint(xx, yy, x, y, w, h);
-            this.bathJuice.onPointer(b, type, pt.x, pt.y, this.phase, this.now());
+            const now = this.now();
+            this.bathEffectsUntil = now + 2000;
+            this.bathJuice.onPointer(b, type, pt.x, pt.y, this.phase, now);
             b.pointer(type, pt.x, pt.y);
         };
         u.hit('bath-surface', x, y, w, h, { down: (a, bb) => forward('down', a, bb), move: (a, bb) => forward('move', a, bb), up: (a, bb) => forward('up', a, bb), cancel: () => forward('cancel', 0, 0) });
@@ -14159,41 +14347,100 @@ class CornerRescueGame {
             this.bathJuice.renderTurboBar(u, noteY + noteH - 40, b);
         u.woodPlaque(10, trayY, 370, trayH, 13);
         const labels = ['温水淋', '软毛刷', '香波皂', '小花洒', '暖风机'];
-        const step = isRest ? 5 : SPA_STEPS.indexOf(phase);
+        const next = this.progress === 100 ? SPA_STEPS[completedSteps] : undefined, ty = trayY + 6, th = trayH - 13;
+        const drawTool = (tool, i, cx, cy) => {
+            drawBathTool(u, tool, cx, cy - 8, isRest ? .78 : 1.03);
+            c.fillStyle = tool === next ? INK : '#61533e';
+            c.font = 'bold 12px serif';
+            c.textAlign = 'center';
+            c.textBaseline = 'middle';
+            c.fillText(labels[i], cx, cy + (isRest ? 12 : 17));
+            if (i < completedSteps) {
+                paintGuestOval(c, cx + 25, ty + 9, 6.5, 6.5, 0, '#648466');
+                c.fillStyle = '#fffaf0';
+                c.font = 'bold 10px sans-serif';
+                c.fillText('✓', cx + 25, ty + 9);
+            }
+        };
         SPA_STEPS.forEach((tool, i) => {
-            const isNext = this.progress === 100 && i === step + 1, isActive = phase === tool;
-            const tx = 19 + i * 71, ty = trayY + 6, th = trayH - 13;
-            if (isNext && b.isFirstCare)
-                this.drawNextGlow(tx, ty, 68, th, time);
-            u.button(tool, '', tx, ty, 68, th, () => b.setTool(tool), isNext ? 'clay' : isActive ? 'light' : 'subtle', isActive || isNext, (cx, cy) => {
-                drawBathTool(u, tool, cx, cy - 8, isRest ? .78 : 1.03);
-                c.fillStyle = isNext ? '#fff9ec' : '#61533e';
-                c.font = 'bold 12px serif';
+            if (tool === next)
+                return;
+            const isActive = phase === tool && i >= completedSteps;
+            u.button(tool, '', 19 + i * 71, ty, 68, th, () => b.setTool(tool), isActive ? 'light' : 'subtle', isActive, (cx, cy) => drawTool(tool, i, cx, cy));
+        });
+        if (next)
+            this.drawNextGlow(next, 53 + completedSteps * 71, ty + th / 2, th, th, time, (cx, cy) => drawTool(next, completedSteps, cx, cy), () => b.setTool(next));
+        if (isRest)
+            this.drawNextGlow('open-dossier', 195, u.bottom - 27, 324, 40, time, (cx, cy) => {
                 c.textAlign = 'center';
                 c.textBaseline = 'middle';
-                c.fillText(labels[i], cx, cy + (isRest ? 12 : 17));
-                if (i < step) {
-                    paintGuestOval(c, tx + 59, ty + 9, 6.5, 6.5, 0, '#648466');
-                    c.fillStyle = '#fffaf0';
-                    c.font = 'bold 10px sans-serif';
-                    c.fillText('✓', tx + 59, ty + 9);
-                }
-            });
-        });
-        if (phase === 'rest') {
-            if (b.isFirstCare)
-                this.drawNextGlow(19, u.bottom - 48, 352, 43, time);
-            u.button('open-dossier', '抱出澡盆 · 擦干看清真容 →', 19, u.bottom - 48, 352, 43, () => this.openDossier(), 'primary');
-        }
+                c.font = 'bold 16px sans-serif';
+                c.fillStyle = INK;
+                c.fillText('抱出澡盆 · 擦干看清真容 →', cx, cy);
+            }, () => this.openDossier());
     }
-    drawNextGlow(x, y, w, h, time) {
-        const inset = this.platform.reducedMotion ? 3 : 3 + 1.5 * Math.sin(time / 270);
-        this.ui.card(x - inset, y - inset, w + inset * 2, h + inset * 2, '#ffdf90', '#976f3c', 12);
+    drawNextGlow(id, cx, cy, w, h, time, drawContent, onTap) {
+        const u = this.ui, c = u.ctx, pulse = this.platform.reducedMotion ? .4 : (1 + Math.sin(time / 215)) / 2;
+        const scale = 1.02 + .10 * pulse, rim = 2 + 2 * pulse;
+        c.save();
+        c.translate(cx, cy);
+        c.scale(scale, scale);
+        u.drawWarmGlow(0, 0, w / 2 + 9, h / 2 + 9);
+        c.beginPath();
+        appendArtRoundRect(c, -w / 2 - rim, -h / 2 - rim, w + 2 * rim, h + 2 * rim, h / 2 + rim);
+        c.strokeStyle = '#fff4b0';
+        c.lineWidth = 2;
+        c.stroke();
+        c.beginPath();
+        appendArtRoundRect(c, -w / 2, -h / 2, w, h, h / 2);
+        const face = c.createLinearGradient(0, -h / 2, 0, h / 2);
+        face.addColorStop(0, '#fff2ad');
+        face.addColorStop(.43, '#fffef4');
+        face.addColorStop(1, '#ffedac');
+        c.fillStyle = face;
+        c.fill();
+        c.strokeStyle = '#db992f';
+        c.lineWidth = 3.5;
+        c.stroke();
+        c.beginPath();
+        appendArtRoundRect(c, 2 - w / 2, 2 - h / 2, w - 4, h - 4, h / 2 - 2);
+        c.strokeStyle = '#fffef1';
+        c.lineWidth = 2;
+        c.stroke();
+        drawContent(0, u.isPressed(id) ? 1 : 0);
+        c.restore();
+        const hitW = (w + 2 * rim) * scale, hitH = (h + 2 * rim) * scale;
+        u.hit(id, cx - hitW / 2, cy - hitH / 2, hitW, hitH, { tap: onTap });
     }
     showNotice(text) {
         this.notice = { text, until: this.now() + 2200 };
         this.scheduleShopEvents();
         this.render();
+    }
+    scheduleGuide(at, now) {
+        if (at === this.guideWakeAt)
+            return;
+        clearTimeout(this.guideTimer);
+        this.guideTimer = 0;
+        this.guideWakeAt = at;
+        if (Number.isFinite(at))
+            this.guideTimer = setTimeout(() => {
+                this.guideTimer = 0;
+                this.guideWakeAt = Infinity;
+                this.render();
+            }, Math.ceil(at - now));
+    }
+    drawIdleGuide(time) {
+        var _a;
+        const u = this.ui;
+        const isShop = this.scene === 'home' || this.isTitleOpen;
+        if (isShop) {
+            const action = !u.hasModal && (this.isTitleOpen || this.homeTab !== 'journal') && (u.heroAction || ((_a = u.regions.find(r => r.id === 'cold-open-start')) === null || _a === void 0 ? void 0 : _a.id));
+            if (this.guides.getGuideAge(action ? 'shop' : '', time) >= 0 && action)
+                u.drawActionGuide(action);
+        }
+        const at = this.guides.dueAt;
+        this.scheduleGuide((isShop || this.scene === 'billing') && !u.hasModal && time < at ? at : Infinity, time);
     }
     render() {
         var _a, _b;
@@ -14208,6 +14455,7 @@ class CornerRescueGame {
             this.drawTitle();
             if (this.playtestPage)
                 this.drawPlaytest();
+            this.drawIdleGuide(t);
             this.ui.drawEffects(t);
             this.ui.drawCapsule();
             if (!this.frame && this.ui.hasActiveEffects(t))
@@ -14265,6 +14513,7 @@ class CornerRescueGame {
             this.ui.block(this.ui.top, null);
         if (this.playtestPage)
             this.drawPlaytest();
+        this.drawIdleGuide(t);
         this.ui.drawEffects(t);
         this.ui.drawCapsule();
         if (!this.frame && this.needsFrame())
@@ -14273,9 +14522,10 @@ class CornerRescueGame {
     needsFrame() {
         var _a;
         const hasModal = this.blindBox.isOpen || this.gallery.isOpen || this.specials.isOpen || this.progression.isOpen || this.handbook.isOpen || this.postcardBox.isOpen || this.waitingNook.isOpen || this.videoInbox.isOpen || this.ageGuide.isOpen || this.isConfirmingReset || !!this.archive;
+        const needsBathFrame = !!this.bath && (this.progress < 100 || !this.platform.reducedMotion || this.now() < this.bathEffectsUntil);
         return !!(this.ui.hasActiveEffects(this.now()) || this.ui.isScrolling || this.offer || this.gallery.needsAnimation ||
             (!hasModal && this.scene === 'home' && this.homeTab === 'nook' && this.waitingNook.needsAnimation(this.now())) ||
-            (!hasModal && (this.bath || ((_a = this.aftercare) === null || _a === void 0 ? void 0 : _a.needsAnimation(this.now())))));
+            (!hasModal && (needsBathFrame || ((_a = this.aftercare) === null || _a === void 0 ? void 0 : _a.needsAnimation(this.now())))));
     }
     requestPaint() {
         if (!this.frame)
